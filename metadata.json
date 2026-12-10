@@ -1,0 +1,6 @@
+{
+  "name": "Antenatal Nursing History",
+  "description": "An 8-step clinical antenatal nursing history intake, obstetric assessment, care plan, and A4 PDF documentation tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
